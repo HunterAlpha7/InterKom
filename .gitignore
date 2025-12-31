@@ -1,0 +1,44 @@
+# =========================
+# FRONTEND (turfSeekerApp)
+# =========================
+turfSeekerApp/node_modules/
+turfSeekerApp/.expo/
+turfSeekerApp/dist/
+turfSeekerApp/npm-debug.*
+turfSeekerApp/*.jks
+turfSeekerApp/*.p8
+turfSeekerApp/*.p12
+turfSeekerApp/*.key
+turfSeekerApp/*.mobileprovision
+turfSeekerApp/*.orig.*
+turfSeekerApp/web-build/
+turfSeekerApp/ios/
+turfSeekerApp/android/
+
+# =========================
+# BACKEND (turfseekerbackend)
+# =========================
+turfseekerbackend/node_modules/
+turfseekerbackend/dist/
+turfseekerbackend/.env
+turfseekerbackend/coverage/
+turfseekerbackend/*.log
+turfseekerbackend/npm-debug.log*
+turfseekerbackend/yarn-debug.log*
+turfseekerbackend/yarn-error.log*
+turfseekerbackend/pnpm-debug.log*
+turfseekerbackend/src/modules/booking/postman.booking.md
+turfseekerbackend/src/modules/player/postman.player.md
+turfseekerbackend/src/modules/notification/postman.notification.md
+
+# =========================
+# COMMON / GLOBAL
+# =========================
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
+logs/
+tmp/
+
